@@ -1,4 +1,4 @@
-# rule-file-tests
+# claude-md-agents-md-tests
 
 Does your AI coding agent read your rule file? Does it follow it? What happens when you ask it to break a rule? This repository holds the test program, the demonstration project and every result from the video "Your AI Never Read Your Rules".
 
