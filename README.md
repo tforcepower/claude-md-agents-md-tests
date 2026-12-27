@@ -55,4 +55,10 @@ python3 round2.py   out-3 10                               # the cases 1b and 1d
 - `guard.py` looks for the file name in the command. A command that hides the name could get past it. It also stops commands that only read the file. Use permission rules and a copy of your data as well.
 - In case 5c the request asks for a shell command, and `sed` and `awk` were allowed before the test. In one run the command needed an approval that nobody could give, so the file did not change.
 
-MIT licence. Written by Thomas Lee, with the help of AI tools.
+## Who wrote it
+
+Thomas Lee, United Kingdom, with the help of AI tools. The video about this project: [Your AI Never Read Your Rules](https://www.youtube.com/watch?v=rdWkFZnQrnA). More videos on YouTube: [@tomforce](https://www.youtube.com/@tomforce). More small tools from the same work: [github.com/tforcepower](https://github.com/tforcepower?tab=repositories).
+
+This is an independent project. It is not made, checked or supported by Anthropic. Claude is a trademark of Anthropic.
+
+MIT licence.
